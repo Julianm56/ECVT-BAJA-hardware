@@ -3846,6 +3846,12 @@
 		(uuid "ecd38ea0-f73f-4081-88f7-fbb944073b63")
 	)
 	(junction
+		(at 107.95 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "efca0b6f-43ca-44e7-8cc0-77112c255029")
+	)
+	(junction
 		(at 177.8 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4331,7 +4337,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 111.76) (xy 104.14 111.76)
+			(xy 111.76 111.76) (xy 107.95 111.76)
 		)
 		(stroke
 			(width 0)
@@ -4418,6 +4424,16 @@
 			(type default)
 		)
 		(uuid "848ebb33-4a2e-473c-a7fb-77c676780faf")
+	)
+	(wire
+		(pts
+			(xy 107.95 111.76) (xy 104.14 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9006223b-7def-4cb6-bbab-f7b720cfc25f")
 	)
 	(polyline
 		(pts
@@ -7309,7 +7325,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 104.14 111.76 0)
+		(at 104.14 111.76 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7319,7 +7335,7 @@
 		(dnp no)
 		(uuid "3e27e7e5-78b6-4d8c-8834-437123d9ff08")
 		(property "Reference" "#PWR08"
-			(at 104.14 118.11 0)
+			(at 97.79 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7330,7 +7346,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 104.14 116.84 0)
+			(at 99.06 111.76 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8046,6 +8062,84 @@
 			(project "ECVT_PCB_ENCODER"
 				(path "/747ecfd9-0f2c-48fd-b60a-33eeca55acd6"
 					(reference "#PWR021")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 107.95 111.76 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6a0e7aad-ab5d-4fcb-b41a-8ad43a98df3c")
+		(property "Reference" "TP9"
+			(at 101.346 115.062 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 101.346 117.602 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 102.87 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 102.87 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 107.95 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "79aeff8e-20fb-4b69-bfcd-6a15016f3503")
+		)
+		(instances
+			(project "ECVT_PCB_ENCODER"
+				(path "/747ecfd9-0f2c-48fd-b60a-33eeca55acd6"
+					(reference "TP9")
 					(unit 1)
 				)
 			)
