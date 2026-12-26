@@ -4,6 +4,12 @@
 	(generator_version "10.0")
 	(uuid "747ecfd9-0f2c-48fd-b60a-33eeca55acd6")
 	(paper "A4")
+	(title_block
+		(title "2027-ECVT-E2 Encoder")
+		(date "2026-12-01")
+		(rev "REV A")
+		(company "BAJA")
+	)
 	(lib_symbols
 		(symbol "Connector:TestPoint"
 			(pin_numbers
@@ -5905,7 +5911,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 49.53 168.91 0)
+		(at 50.8 144.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5916,7 +5922,7 @@
 		(fields_autoplaced yes)
 		(uuid "195af191-ac23-4c82-9e86-59b8791eedd6")
 		(property "Reference" "H2"
-			(at 52.07 166.3699 0)
+			(at 53.34 142.2399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5927,7 +5933,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 52.07 168.9099 0)
+			(at 53.34 144.7799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5938,7 +5944,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_DIN965_Pad"
-			(at 49.53 168.91 0)
+			(at 50.8 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5949,7 +5955,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 49.53 168.91 0)
+			(at 50.8 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5960,7 +5966,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 49.53 168.91 0)
+			(at 50.8 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6065,7 +6071,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 52.07 185.42 0)
+		(at 53.34 161.29 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6076,7 +6082,7 @@
 		(fields_autoplaced yes)
 		(uuid "1ce24064-4dd1-479d-9e98-ec2338202bea")
 		(property "Reference" "H5"
-			(at 54.61 182.8799 0)
+			(at 55.88 158.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6087,7 +6093,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 54.61 185.4199 0)
+			(at 55.88 161.2899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6098,7 +6104,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_DIN965_Pad"
-			(at 52.07 185.42 0)
+			(at 53.34 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6109,7 +6115,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 52.07 185.42 0)
+			(at 53.34 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6120,7 +6126,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 52.07 185.42 0)
+			(at 53.34 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6461,7 +6467,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 52.07 187.96 0)
+		(at 53.34 163.83 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6472,7 +6478,7 @@
 		(fields_autoplaced yes)
 		(uuid "233b2fd2-d296-4270-9756-dcecbb352a8b")
 		(property "Reference" "#PWR023"
-			(at 52.07 194.31 0)
+			(at 53.34 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6483,7 +6489,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 52.07 193.04 0)
+			(at 53.34 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6493,7 +6499,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 52.07 187.96 0)
+			(at 53.34 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6504,7 +6510,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 52.07 187.96 0)
+			(at 53.34 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6515,7 +6521,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 52.07 187.96 0)
+			(at 53.34 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7091,7 +7097,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 49.53 171.45 0)
+		(at 50.8 147.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7102,7 +7108,7 @@
 		(fields_autoplaced yes)
 		(uuid "3804c565-2bbc-4c99-87a8-48be7247aa73")
 		(property "Reference" "#PWR020"
-			(at 49.53 177.8 0)
+			(at 50.8 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7113,7 +7119,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 49.53 176.53 0)
+			(at 50.8 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7123,7 +7129,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 49.53 171.45 0)
+			(at 50.8 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7134,7 +7140,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 49.53 171.45 0)
+			(at 50.8 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7145,7 +7151,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 49.53 171.45 0)
+			(at 50.8 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7811,7 +7817,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 26.67 168.91 0)
+		(at 27.94 144.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7822,7 +7828,7 @@
 		(fields_autoplaced yes)
 		(uuid "472eb124-22aa-4235-a4cc-4f9398e1ed9d")
 		(property "Reference" "H1"
-			(at 29.21 166.3699 0)
+			(at 30.48 142.2399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7833,7 +7839,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 29.21 168.9099 0)
+			(at 30.48 144.7799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7844,7 +7850,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_DIN965_Pad"
-			(at 26.67 168.91 0)
+			(at 27.94 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7855,7 +7861,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 26.67 168.91 0)
+			(at 27.94 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7866,7 +7872,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 26.67 168.91 0)
+			(at 27.94 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7991,7 +7997,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 72.39 171.45 0)
+		(at 73.66 147.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8002,7 +8008,7 @@
 		(fields_autoplaced yes)
 		(uuid "5db6de08-29e6-4f13-8d0e-26aab58ead8e")
 		(property "Reference" "#PWR021"
-			(at 72.39 177.8 0)
+			(at 73.66 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8013,7 +8019,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 72.39 176.53 0)
+			(at 73.66 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8023,7 +8029,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 72.39 171.45 0)
+			(at 73.66 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8034,7 +8040,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 72.39 171.45 0)
+			(at 73.66 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8045,7 +8051,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 72.39 171.45 0)
+			(at 73.66 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8147,7 +8153,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 80.01 187.96 0)
+		(at 81.28 163.83 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8158,7 +8164,7 @@
 		(fields_autoplaced yes)
 		(uuid "6b1d38a7-8f12-47f8-bbf1-81e29990d621")
 		(property "Reference" "#PWR024"
-			(at 80.01 194.31 0)
+			(at 81.28 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8169,7 +8175,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 80.01 193.04 0)
+			(at 81.28 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8179,7 +8185,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 80.01 187.96 0)
+			(at 81.28 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8190,7 +8196,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 80.01 187.96 0)
+			(at 81.28 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8201,7 +8207,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 80.01 187.96 0)
+			(at 81.28 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8225,7 +8231,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 26.67 171.45 0)
+		(at 27.94 147.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8236,7 +8242,7 @@
 		(fields_autoplaced yes)
 		(uuid "77a3128c-b986-4969-8c0e-21b7af9ec654")
 		(property "Reference" "#PWR019"
-			(at 26.67 177.8 0)
+			(at 27.94 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8247,7 +8253,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 26.67 176.53 0)
+			(at 27.94 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8257,7 +8263,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 26.67 171.45 0)
+			(at 27.94 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8268,7 +8274,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 26.67 171.45 0)
+			(at 27.94 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8279,7 +8285,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 26.67 171.45 0)
+			(at 27.94 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8382,7 +8388,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 26.67 187.96 0)
+		(at 27.94 163.83 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8393,7 +8399,7 @@
 		(fields_autoplaced yes)
 		(uuid "7f67ec90-0b66-43a1-bcbd-978288d9367b")
 		(property "Reference" "#PWR022"
-			(at 26.67 194.31 0)
+			(at 27.94 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8404,7 +8410,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 26.67 193.04 0)
+			(at 27.94 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8414,7 +8420,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 26.67 187.96 0)
+			(at 27.94 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8425,7 +8431,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 26.67 187.96 0)
+			(at 27.94 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8436,7 +8442,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 26.67 187.96 0)
+			(at 27.94 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8933,7 +8939,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 72.39 168.91 0)
+		(at 73.66 144.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8944,7 +8950,7 @@
 		(fields_autoplaced yes)
 		(uuid "a35ffd9e-1426-4e82-8b39-a5a94b033775")
 		(property "Reference" "H3"
-			(at 74.93 166.3699 0)
+			(at 76.2 142.2399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8955,7 +8961,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 74.93 168.9099 0)
+			(at 76.2 144.7799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8966,7 +8972,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_DIN965_Pad"
-			(at 72.39 168.91 0)
+			(at 73.66 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8977,7 +8983,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 72.39 168.91 0)
+			(at 73.66 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8988,7 +8994,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 72.39 168.91 0)
+			(at 73.66 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10765,7 +10771,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 80.01 185.42 0)
+		(at 81.28 161.29 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10776,7 +10782,7 @@
 		(fields_autoplaced yes)
 		(uuid "d425c1d3-ab1b-494f-a09f-867c384717cf")
 		(property "Reference" "H6"
-			(at 82.55 182.8799 0)
+			(at 83.82 158.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10787,7 +10793,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 82.55 185.4199 0)
+			(at 83.82 161.2899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10798,7 +10804,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_DIN965_Pad"
-			(at 80.01 185.42 0)
+			(at 81.28 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10809,7 +10815,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 80.01 185.42 0)
+			(at 81.28 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10820,7 +10826,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 80.01 185.42 0)
+			(at 81.28 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11031,7 +11037,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 26.67 185.42 0)
+		(at 27.94 161.29 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11042,7 +11048,7 @@
 		(fields_autoplaced yes)
 		(uuid "d73a43ca-7891-459f-bb91-bcd2676dbe97")
 		(property "Reference" "H4"
-			(at 29.21 182.8799 0)
+			(at 30.48 158.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11053,7 +11059,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 29.21 185.4199 0)
+			(at 30.48 161.2899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11064,7 +11070,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_DIN965_Pad"
-			(at 26.67 185.42 0)
+			(at 27.94 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11075,7 +11081,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 26.67 185.42 0)
+			(at 27.94 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11086,7 +11092,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 26.67 185.42 0)
+			(at 27.94 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

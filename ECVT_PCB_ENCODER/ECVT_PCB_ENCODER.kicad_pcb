@@ -5985,7 +5985,7 @@
 		(embedded_fonts no)
 		(model "C:/Documents/ECE498/ECVT-BAJA-hardware/Shared Elements/Teensy/Footprint/teensy.pretty/Teensy4.0_Pins_3D.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 2.5)
 			)
 			(scale
 				(xyz 1 1 1)

@@ -237,7 +237,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "REV A"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -653,7 +653,7 @@
         "uuid": "747ecfd9-0f2c-48fd-b60a-33eeca55acd6"
       }
     ],
-    "used_designators": "TP3,TP9,R19,#PWR17",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [

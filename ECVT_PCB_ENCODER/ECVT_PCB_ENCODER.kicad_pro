@@ -237,7 +237,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "REV A"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -641,7 +641,7 @@
       "model_mode": 4,
       "workbook_filename": ""
     },
-    "page_layout_descr_file": "",
+    "page_layout_descr_file": "Test",
     "plot_directory": "",
     "reuse_designators": true,
     "subpart_first_id": 65,
